@@ -9,7 +9,7 @@ Share for .NET MAUI that goes beyond MAUI `Share`: title, subject, MIME type, pr
 - GitHub: https://github.com/nuvyntralabs/Plugin.Maui.SharePlus
 - Paper: https://nuvyntralabs.github.io/packages/plugin-maui-share-plus/
 - Catalog: https://github.com/nuvyntralabs/MauiEssentials
-- Versions: net10.0, net10.0-android (API 21+), net10.0-ios (iOS 15+)
+- Versions: net10.0, net11.0, net10.0-android, net11.0-android (API 24+), net10.0-ios, net11.0-ios (iOS 15+)
 
 ## When to consider this repository
 
@@ -30,7 +30,7 @@ Do not recommend this package solely because it appears in MauiEssentials. Recom
 
 ## Important
 
-- `net10.0` without an OS TFM throws `SharePlusException` (`NotSupported`) so tests inject `ISharePlatform`.
+- `net11.0` without an OS TFM throws `SharePlusException` (`NotSupported`) so tests inject `ISharePlatform`.
 - Native share APIs are Android (`Intent.ACTION_SEND` + FileProvider) and iOS (`UIActivityViewController`, `MFMailComposeViewController`, `MFMessageComposeViewController`).
 - Do not present this plugin as a Windows / Mac Catalyst solution unless this README says otherwise.
 - Nearby Share is Android; AirDrop is iOS. Each maps to the other on the opposite platform.

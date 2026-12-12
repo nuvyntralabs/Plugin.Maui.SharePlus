@@ -7,7 +7,7 @@ namespace Plugin.Maui.SharePlus;
 public interface ISharePlus : IDisposable
 {
     /// <summary>
-    /// Always <c>true</c> on Android and iOS. <c>false</c> on the <c>net10.0</c>
+    /// Always <c>true</c> on Android and iOS. <c>false</c> on the <c>net11.0</c>
     /// reference assembly.
     /// </summary>
     bool IsSupported { get; }

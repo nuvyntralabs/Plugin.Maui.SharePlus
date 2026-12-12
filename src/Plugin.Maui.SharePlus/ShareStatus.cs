@@ -29,7 +29,7 @@ public enum ShareStatus
     Failed = 3,
 
     /// <summary>
-    /// The current platform does not support sharing (the <c>net10.0</c> reference assembly).
+    /// The current platform does not support sharing (the <c>net11.0</c> reference assembly).
     /// </summary>
     NotSupported = 4
 }
